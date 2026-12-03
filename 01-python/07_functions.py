@@ -54,3 +54,16 @@ train_model(
     epochs=5,
     learning_rate=0.001
 )
+
+
+
+# Recusrive function: The function that calls itself
+
+def factorial(n):
+    if n==1 or n==0:
+        return n
+    return n * factorial(n-1)
+
+
+f=int(input("enter the number"))
+print(f"the factorial of the number is {factorial(f)}")
